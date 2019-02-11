@@ -12,4 +12,4 @@ En example:
 Exemple:
 > Invoke-RestMethod -Method POST -Uri  "http://localhost:8000/createnewvm/ \<nom>/\<nbrproc>/\<nbrRAM>/\<vswitch>"
 
-Démarrer l'API sur un serveur ou un ordinateur pouvant accéder aux autres postes souhaités et accédez-y via l'URL paramétrée. Cela fonctionne également en local.
+Démarrerz l'API sur un serveur ou un ordinateur pouvant accéder aux autres postes souhaités et accédez-y via l'URL paramétrée. Cela fonctionne également en local.
