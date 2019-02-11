@@ -8,8 +8,9 @@ This kind of tool, API, will help you to build some backend Powershell functions
 As an example:
 1. First, you create a crazy function to deploy, with some parameters, a new Virtual Hyper-V machine.
 1. Second, you add this func in the API Modules directory.
-1. Third, you type your URL in Powershell command and TADAA, VM is created.
-Like:
+1. Third, you type your URL with POST method and TADAA, VM is created.
+Like this in a Posh commandline:
 > Invoke-RestMethod -Method POST -Uri  "http://localhost:8000/createnewvm/ \<name>/\<procnumb>/\<RAMnumb>/\<vswitch>"
+But you could use this from a PHP page.
 
 Start the POSH API script on a server or computer which can access to others devices with Powershell and run. It also works with local computer/server.
